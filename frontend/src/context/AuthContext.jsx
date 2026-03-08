@@ -4,7 +4,7 @@ import axios from 'axios';
 const AuthContext = createContext();
 
 // Dynamic API URL for easier debugging on different networks
-const API_BASE_URL = `http://${window.location.hostname}:5000/api/auth`;
+const API_BASE_URL = "https://communityconnect-event-planner.onrender.com/api/auth";
 
 export const AuthProvider = ({ children }) => {
     const [user, setUser] = useState(null);
